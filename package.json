@@ -42,7 +42,7 @@
     "publish": [
       {
         "provider": "github",
-        "owner": "munse1983-design",
+        "owner": "munsi1983-design",
         "repo": "MultiStream-Viewer",
         "releaseType": "release"
       }
